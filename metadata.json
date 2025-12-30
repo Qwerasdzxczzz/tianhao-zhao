@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 平面四杆机构探索",
+  "description": "一个交互式教育工具，用于可视化、模拟和分析三种基本的铰链四杆机构（曲柄摇杆、双曲柄、双摇杆），并具有实时 AI 工程分析功能。",
+  "requestFramePermissions": []
+}
